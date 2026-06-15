@@ -23,8 +23,8 @@ from google.adk.agents import LlmAgent
 from google.adk.models.lite_llm import LiteLlm
 
 from src.config.settings import settings
-from src.agents.support_agent import support_agent
-from src.agents.sales_agent import sales_agent
+from src.agents.support_agent import create_support_agent
+from src.agents.sales_agent import create_sales_agent
 from src.guardrails.input_guard import check_input
 from src.guardrails.output_guard import check_output
 from src.observability.langsmith_config import setup_tracing
@@ -92,6 +92,9 @@ class EComOrchestrator:
         self._session_costs: dict[str, dict] = {}
 
     def _build_agent(self) -> LlmAgent:
+        # Create fresh sub-agent instances (ADK agents can only have one parent)
+        _support = create_support_agent()
+        _sales = create_sales_agent()
         return LlmAgent(
             name="orchestrator",
             model=LiteLlm(
@@ -101,7 +104,7 @@ class EComOrchestrator:
             ),
             description="Routes customer queries to Support or Sales agents.",
             instruction=ORCHESTRATOR_SYSTEM_PROMPT,
-            sub_agents=[support_agent, sales_agent],
+            sub_agents=[_support, _sales],
         )
 
     def classify_intent(self, message: str) -> str:

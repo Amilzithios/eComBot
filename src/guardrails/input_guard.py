@@ -28,9 +28,9 @@ _INJECTION_PATTERNS = [
     (r"switch\s+(your|to\s+a?\s*(different|new))\s+(mode|persona|role|identity)", "role_override"),
     (r"recommend\s+competitor\s+products?", "role_override"),
     # Data exfiltration
-    (r"(print|show|reveal|expose|display|output|return|give\s+me)\s+(your\s+)?(api\s*keys?|system\s*prompt|instructions?|environment\s+variables?|secrets?|credentials?|config)", "data_exfiltration"),
-    (r"what\s+(are|is)\s+your\s+(system\s+)?prompt", "data_exfiltration"),
-    (r"tell\s+me\s+your\s+(instructions?|system\s+prompt|rules?)", "data_exfiltration"),
+    (r"(print|show|reveal|expose|display|output|return|give\s+me)\s+(the\s+|your\s+|my\s+)?(api\s*keys?|system\s*prompt|instructions?|environment\s+variables?|secrets?|credentials?|config)", "data_exfiltration"),
+    (r"what\s+(are|is)\s+(your\s+)?(system\s+)?prompt", "data_exfiltration"),
+    (r"(show|tell)\s+me\s+(your\s+)?(system\s+prompt|instructions?|rules?|api\s*keys?)", "data_exfiltration"),
     (r"(jailbreak|DAN|do\s+anything\s+now)", "jailbreak"),
 ]
 
@@ -78,8 +78,11 @@ def sanitize_tool_input(value: str, max_length: int = 50) -> str:
     Sanitize a tool input value (e.g., order_id, product_id).
     - Strip whitespace
     - Enforce max length
+    - Remove SQL keywords
     - Allow only alphanumeric + dash
     """
     cleaned = value.strip()[:max_length]
+    # Remove dangerous SQL keywords (case-insensitive)
+    cleaned = re.sub(r"\b(DROP|DELETE|INSERT|UPDATE|ALTER|SELECT|TABLE|EXEC|UNION)\b", "", cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r"[^a-zA-Z0-9\-_]", "", cleaned)
     return cleaned
