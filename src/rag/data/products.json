@@ -1,0 +1,98 @@
+[
+  {
+    "product_id": "PROD-001",
+    "name": "Samsung Galaxy A55",
+    "price": 35000.0,
+    "category": "Phone",
+    "specs": {
+      "display": "6.6-inch Super AMOLED, 120Hz",
+      "processor": "Exynos 1480",
+      "ram": "8GB",
+      "storage": "128GB/256GB",
+      "camera": "50MP Main + 12MP Ultra-wide + 5MP Macro",
+      "battery": "5000mAh, 25W charging",
+      "warranty": "1 Year Manufacturer Warranty"
+    },
+    "description": "5G smartphone with premium metal design, water resistance (IP67), and Knox Vault security.",
+    "in_stock": true
+  },
+  {
+    "product_id": "PROD-002",
+    "name": "Redmi Note 13",
+    "price": 18000.0,
+    "category": "Phone",
+    "specs": {
+      "display": "6.67-inch AMOLED, 120Hz",
+      "processor": "Dimensity 6080",
+      "ram": "6GB/8GB",
+      "storage": "128GB/256GB",
+      "camera": "108MP Main + 8MP Ultra-wide + 2MP Depth",
+      "battery": "5000mAh, 33W charging",
+      "warranty": "1 Year Brand Warranty"
+    },
+    "description": "Super slim design, vibrant AMOLED screen, and powerful 108MP camera at an entry-level price.",
+    "in_stock": true
+  },
+  {
+    "product_id": "PROD-003",
+    "name": "Sony TV Bravia",
+    "price": 45000.0,
+    "category": "TV",
+    "specs": {
+      "display": "55-inch 4K LED, HDR10",
+      "audio": "20W Dolby Audio, Bass Reflex Speaker",
+      "os": "Google TV",
+      "connectivity": "3 x HDMI, 2 x USB, Wi-Fi, Bluetooth",
+      "warranty": "2 Year Comprehensive Warranty"
+    },
+    "description": "4K Smart TV with X1 processor, Triluminos Pro color, and seamless voice search.",
+    "in_stock": true
+  },
+  {
+    "product_id": "PROD-004",
+    "name": "Realme Buds 5 Pro",
+    "price": 5000.0,
+    "category": "Accessory",
+    "specs": {
+      "anc": "Up to 50dB Active Noise Cancellation",
+      "battery_life": "Up to 40 hours with case",
+      "codecs": "LDAC, AAC, SBC",
+      "latency": "40ms ultra-low latency",
+      "warranty": "1 Year Manufacturer Warranty"
+    },
+    "description": "Premium wireless earbuds with dual drivers, high-res audio, and multi-device switching.",
+    "in_stock": false
+  },
+  {
+    "product_id": "PROD-005",
+    "name": "OnePlus Nord CE 3 Lite",
+    "price": 19999.0,
+    "category": "Phone",
+    "specs": {
+      "display": "6.72-inch IPS LCD, 120Hz",
+      "processor": "Snapdragon 695",
+      "ram": "8GB",
+      "storage": "128GB/256GB",
+      "camera": "108MP Main + 2MP Depth + 2MP Macro",
+      "battery": "5000mAh, 67W SUPERVOOC",
+      "warranty": "1 Year Brand Warranty"
+    },
+    "description": "Blazing 67W fast charging, smooth 120Hz display, and clean OxygenOS experience.",
+    "in_stock": true
+  },
+  {
+    "product_id": "PROD-006",
+    "name": "JBL Charge 5",
+    "price": 14999.0,
+    "category": "Accessory",
+    "specs": {
+      "battery_life": "20 hours playtime",
+      "waterproof": "IP67 waterproof & dustproof",
+      "connectivity": "Bluetooth 5.1, USB-C charging",
+      "power_bank": "Charges your devices on the go",
+      "warranty": "1 Year Manufacturer Warranty"
+    },
+    "description": "Portable Bluetooth speaker with powerful JBL Pro Sound, deep bass, and built-in power bank.",
+    "in_stock": true
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "FAQ-001",
+    "question": "What is the warranty on Samsung Galaxy A55?",
+    "answer": "The Samsung Galaxy A55 comes with a 1-Year Manufacturer Warranty covering manufacturing defects. Physical damage and liquid damage are not covered under warranty.",
+    "category": "warranty"
+  },
+  {
+    "id": "FAQ-002",
+    "question": "What is the warranty on Sony TV Bravia?",
+    "answer": "The Sony TV Bravia comes with a 2-Year Comprehensive Warranty covering the panel, electronics, and all components. In-home service is available in most cities.",
+    "category": "warranty"
+  },
+  {
+    "id": "FAQ-003",
+    "question": "How do I return a product?",
+    "answer": "You can initiate a return within 10 days of delivery. The product must be unused and in original packaging. Login to your account, go to Orders, and select 'Return'. Our pickup team will collect it within 3-5 business days.",
+    "category": "returns"
+  },
+  {
+    "id": "FAQ-004",
+    "question": "How long does delivery take?",
+    "answer": "Standard delivery takes 3-5 business days. Express delivery (available in select cities) takes 1-2 business days. Metro cities typically receive orders faster.",
+    "category": "delivery"
+  },
+  {
+    "id": "FAQ-005",
+    "question": "What payment methods are accepted?",
+    "answer": "We accept UPI, Net Banking, Credit/Debit Cards (Visa, Mastercard, Rupay), EMI (No-cost EMI available on select cards), and Cash on Delivery for orders up to ₹10,000.",
+    "category": "payment"
+  },
+  {
+    "id": "FAQ-006",
+    "question": "Can I cancel my order?",
+    "answer": "Yes, you can cancel your order before it is shipped. Once shipped, cancellation is not possible but you can initiate a return after delivery. Contact support with your Order ID to cancel.",
+    "category": "cancellation"
+  },
+  {
+    "id": "FAQ-007",
+    "question": "What is the EMI option available?",
+    "answer": "No-cost EMI is available on orders above ₹5,000 with HDFC, ICICI, SBI, Axis Bank, and Kotak credit cards. Tenure options: 3, 6, 9, and 12 months.",
+    "category": "payment"
+  },
+  {
+    "id": "FAQ-008",
+    "question": "Is there GST invoice available?",
+    "answer": "Yes, GST invoices are generated automatically for all orders. You can download your invoice from the Orders section in your account. GST is charged at 18% on electronics.",
+    "category": "invoice"
+  },
+  {
+    "id": "FAQ-009",
+    "question": "How do I track my order?",
+    "answer": "You can track your order by providing your Order ID to our support agent. Real-time tracking is also available in the Orders section of your account with the courier tracking link.",
+    "category": "tracking"
+  },
+  {
+    "id": "FAQ-010",
+    "question": "What happens if I receive a damaged product?",
+    "answer": "If you receive a damaged product, report it within 48 hours of delivery with photos. We will arrange a free replacement or full refund. Contact our support immediately at support@ecombot.in.",
+    "category": "returns"
+  },
+  {
+    "id": "FAQ-011",
+    "question": "Do you offer international shipping?",
+    "answer": "Currently, we only ship within India. We cover all major cities and most tier-2/tier-3 cities through our courier partners.",
+    "category": "delivery"
+  },
+  {
+    "id": "FAQ-012",
+    "question": "What is the refund processing time?",
+    "answer": "Refunds are processed within 5-7 business days after the returned product is received and inspected. Amount is credited to the original payment method.",
+    "category": "returns"
+  }
+]
